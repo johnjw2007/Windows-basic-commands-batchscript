@@ -12,7 +12,7 @@ Navigate to any Windows environment installed on the system or installed inside 
 
 ### Step 2:
 
-Write the Windows commands / batch file . Save each script in a file with a .bat extension. Ensure you have the necessary permissions to perform the operations. Adapt paths as needed based on your system configuration.
+Write the Windows commands/batch file. Save each script in a file with a .bat extension. Ensure you have the necessary permissions to perform the operations. Adapt paths as needed based on your system configuration.
 ### Step 3:
 
 Execute the necessary commands/batch file for the desired output. 
@@ -24,8 +24,8 @@ Create a directory named "my-folder"
 ## COMMAND AND OUTPUT
 
 Remove the directory "my-folder"
-<img width="353" height="92" alt="image" src="https://github.com/user-attachments/assets/897727c8-57c4-4e28-be94-66ce93ef1dd5" />
 
+<img width="353" height="92" alt="image" src="https://github.com/user-attachments/assets/897727c8-57c4-4e28-be94-66ce93ef1dd5" />
 
 ## COMMAND AND OUTPUT
 Create the file Rose.txt
